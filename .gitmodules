@@ -1,3 +1,4 @@
 [submodule "website"]
 	path = website
 	url = https://github.com/sprachherz/website.git
+	branch = feature/hugo-scroll-theme
